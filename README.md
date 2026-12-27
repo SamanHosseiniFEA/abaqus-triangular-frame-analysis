@@ -2,6 +2,8 @@
 
 One steel and concrete triangular frame, modelled three ways so the results can be compared.
 
+Model by **Saman Hosseini**.
+
 ![Beam, 2D and 3D models of the frame](images/overview.jpg)
 
 ## Model
